@@ -1,0 +1,16 @@
+Deploy this site on Hostinger
+
+1. In hPanel, point the domain at this hosting plan and turn on the free SSL certificate.
+2. Create two mailboxes on that same domain, for example hello@yourdomain.com and noreply@yourdomain.com.
+3. Edit mail-config.php before you upload:
+   - to: the mailbox that should receive contact, partner, and newsletter messages
+   - from: the noreply mailbox on the same domain
+   Hostinger delivers PHP mail only when "from" is an address on the site's domain.
+4. Open hPanel, then Files, then File Manager, then public_html.
+5. Upload the contents of this folder into public_html:
+   the HTML pages, css, js, assets, send.php, mail-config.php, .htaccess, and robots.txt.
+   If public_html already has a default index.html, replace it.
+6. Open https://yourdomain.com, then Contact, and send yourself a test message.
+7. If the form says it could not send, check that both addresses in mail-config.php exist under hPanel, Emails.
+
+The pages are plain HTML. Photographs live in assets/images, so the site does not call Unsplash. Forms post to send.php.

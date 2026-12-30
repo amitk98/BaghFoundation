@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get Involved | Bagh Foundation</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,620&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img class="mark" src="assets/favicon.svg" alt="">
+        <span><span class="logo-word">Bagh Foundation</span><span class="logo-sub">Since 2014</span></span>
+      </a>
+      <nav class="nav" data-nav aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="programs.html">Our Programs</a>
+        <a href="impact.html">Our Impact</a>
+        <a class="active" href="involved.html">Get Involved</a>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-btn" type="button" data-open-search aria-label="Search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+        <a class="btn partner" href="contact.html">Talk to us</a>
+        <button class="menu-toggle" type="button" data-menu aria-expanded="false" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow">Get involved</span>
+        <h1>Partner, mentor, or fund a season of work.</h1>
+        <p class="muted">We do not run one-day drop-in volunteering. The useful roles last at least a season and sit beside a local team.</p>
+      </div>
+    </section>
+    <section class="section" style="padding-top:0;">
+      <div class="wrap grid-2">
+        <div class="grid-3" style="grid-template-columns:1fr;">
+          <article class="panel"><h3>Hiring partners</h3><p class="muted">Offer interviews to skills graduates or buy from a coached business.</p></article>
+          <article class="panel"><h3>Mentors</h3><p class="muted">Four evenings across twelve weeks. Bookkeeping, care work, or buyer relations.</p></article>
+          <article class="panel"><h3>Funders</h3><p class="muted">Multi-year gifts restricted to a pathway. We send a written note twice a year.</p></article>
+        </div>
+        <form class="card card-body form" data-form action="send.php" method="post">
+          <input type="hidden" name="form" value="involved">
+          <label class="hp">Company<input name="company" tabindex="-1" autocomplete="off"></label>
+          <h2>Tell us how you want to help</h2>
+          <label>Name<input name="name" required autocomplete="name"></label>
+          <label>Email<input type="email" name="email" required autocomplete="email"></label>
+          <label>Interest
+            <select name="interest">
+              <option>Hiring partner</option>
+              <option>Mentor</option>
+              <option>Funder</option>
+              <option>Local organization</option>
+            </select>
+          </label>
+          <label>Note<textarea name="note" placeholder="Where you are based and what you can offer"></textarea></label>
+          <button class="btn" type="submit">Send interest</button>
+          <p class="notice" data-notice data-err="We could not send that. Email hello@baghfoundation.org and a partnerships lead will reply.">Received. A partnerships lead will reply from hello@baghfoundation.org.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong class="logo-word" style="color:#fffcf7;">Bagh Foundation</strong>
+        <p>Growing livelihoods and restoring the places people call home.</p>
+      </div>
+      <div>
+        <strong>Foundation</strong>
+        <a href="about.html">About Us</a>
+        <a href="impact.html">Our Impact</a>
+        <a href="stories.html">Stories</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <strong>Programs</strong>
+        <a href="programs.html#enterprise">Enterprise</a>
+        <a href="programs.html#skills">Skills</a>
+        <a href="programs.html#labs">Labs</a>
+        <a href="programs.html#civic">Civic</a>
+        <a href="programs.html#grants">Grants</a>
+      </div>
+      <div>
+        <strong>Policies</strong>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms of use</a>
+        <a href="involved.html">Get involved</a>
+      </div>
+    </div>
+    <div class="wrap legal">
+      <span>© <span data-year>2026</span> Bagh Foundation. All rights reserved.</span>
+      <span>Patna · Pokhara · Kisumu · London</span>
+    </div>
+  </footer>
+  <div class="search-modal" data-search><div class="search-box" role="dialog" aria-label="Search"><input data-search-input type="search" placeholder="Search pages"><ul data-search-list></ul></div></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
